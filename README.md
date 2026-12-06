@@ -1,0 +1,1 @@
+Bu benim portfolyo ve uygulama projem.
